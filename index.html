@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SFR — Forfaits Mobile, Fibre & TV | Démonstration StudWeb</title>
+<meta name="description" content="Découvrez les offres mobiles, fibre et TV SFR. Engagez-vous avec le plus grand réseau de France." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Bandeau démo -->
+<div class="demo-banner">
+  <span>🎨 Site de démonstration créé par <strong>StudWeb</strong> — Sites professionnels livrés en 48h dès 89€</span>
+  <a href="#contact-studweb">Me contacter →</a>
+</div>
+
+<!-- Header -->
+<header id="header">
+  <div class="container header-inner">
+    <a href="#" class="logo">
+      <span class="logo-square">SFR</span>
+    </a>
+    <nav class="nav-desktop">
+      <a href="#mobile">Mobile</a>
+      <a href="#fibre">Box & Fibre</a>
+      <a href="#tv">TV</a>
+      <a href="#pro">Pro</a>
+      <a href="#aide">Aide</a>
+    </nav>
+    <div class="header-actions">
+      <a href="#" class="btn-ghost">Espace client</a>
+      <a href="#mobile" class="btn-primary">Voir les offres</a>
+    </div>
+    <button class="burger" aria-label="Menu" onclick="document.body.classList.toggle('menu-open')">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-menu">
+    <a href="#mobile">Mobile</a>
+    <a href="#fibre">Box & Fibre</a>
+    <a href="#tv">TV</a>
+    <a href="#pro">Pro</a>
+    <a href="#aide">Aide</a>
+    <a href="#" class="btn-primary">Espace client</a>
+  </div>
+</header>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <span class="badge">⚡ Offre du moment</span>
+      <h1>Le plus grand réseau de France,<br/><span class="grad">au meilleur prix.</span></h1>
+      <p class="hero-sub">Forfaits 5G illimités, fibre jusqu'à 8 Gb/s, plus de 200 chaînes TV. Sans engagement.</p>
+      <div class="hero-ctas">
+        <a href="#mobile" class="btn-primary lg">Découvrir les offres</a>
+        <a href="#fibre" class="btn-outline lg">Tester mon éligibilité fibre</a>
+      </div>
+      <div class="hero-trust">
+        <div><strong>99%</strong><span>de la population<br/>en 4G</span></div>
+        <div><strong>30M+</strong><span>de clients<br/>en France</span></div>
+        <div><strong>★ 4.6</strong><span>satisfaction<br/>client</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-card">
+        <div class="phone-screen">
+          <div class="signal-bars"><span></span><span></span><span></span><span></span></div>
+          <div class="phone-5g">5G</div>
+          <div class="phone-speed">
+            <div class="speed-num">847</div>
+            <div class="speed-unit">Mb/s</div>
+          </div>
+          <div class="phone-label">Réseau SFR</div>
+        </div>
+      </div>
+      <div class="float-card card-1">
+        <div class="dot"></div>Fibre 8 Gb/s
+      </div>
+      <div class="float-card card-2">
+        🎬 200+ chaînes
+      </div>
+      <div class="float-card card-3">
+        📱 5G illimitée
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section Mobile -->
+<section id="mobile" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Forfaits Mobile</span>
+      <h2>Choisissez le forfait qui vous ressemble</h2>
+      <p>5G incluse, sans engagement, activable en 2 minutes.</p>
+    </div>
+
+    <div class="plans-grid">
+
+      <div class="plan-card">
+        <div class="plan-name">SFR Essentiel</div>
+        <div class="plan-price"><span class="currency">€</span><span class="amount">9</span><span class="cents">,99</span><span class="period">/mois</span></div>
+        <ul class="plan-features">
+          <li>✓ 60 Go en 4G+</li>
+          <li>✓ Appels & SMS illimités</li>
+          <li>✓ 20 Go en Europe/DOM</li>
+          <li>✓ Sans engagement</li>
+        </ul>
+        <a href="#" class="btn-outline full">Choisir ce forfait</a>
+      </div>
+
+      <div class="plan-card popular">
+        <div class="ribbon">★ Le plus choisi</div>
+        <div class="plan-name">SFR 5G</div>
+        <div class="plan-price"><span class="currency">€</span><span class="amount">14</span><span class="cents">,99</span><span class="period">/mois</span></div>
+        <ul class="plan-features">
+          <li>✓ <strong>200 Go en 5G</strong></li>
+          <li>✓ Appels & SMS illimités</li>
+          <li>✓ 35 Go en Europe/DOM</li>
+          <li>✓ SFR TV incluse</li>
+          <li>✓ Sans engagement</li>
+        </ul>
+        <a href="#" class="btn-primary full">Choisir ce forfait</a>
+      </div>
+
+      <div class="plan-card">
+        <div class="plan-name">SFR Premium 5G</div>
+        <div class="plan-price"><span class="currency">€</span><span class="amount">24</span><span class="cents">,99</span><span class="period">/mois</span></div>
+        <ul class="plan-features">
+          <li>✓ <strong>Data illimitée 5G</strong></li>
+          <li>✓ Appels & SMS illimités monde</li>
+          <li>✓ 100 Go en Europe/DOM/USA</li>
+          <li>✓ SFR TV + Cinéma inclus</li>
+          <li>✓ Garantie remplacement 24h</li>
+        </ul>
+        <a href="#" class="btn-outline full">Choisir ce forfait</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Section Fibre -->
+<section id="fibre" class="section dark">
+  <div class="container">
+    <div class="section-head light">
+      <span class="kicker">Box Internet & Fibre</span>
+      <h2>La fibre la plus rapide de France</h2>
+      <p>Jusqu'à 8 Gb/s en téléchargement. Wi-Fi 7 inclus.</p>
+    </div>
+
+    <div class="fibre-layout">
+      <div class="fibre-card">
+        <div class="fibre-head">
+          <div>
+            <div class="fibre-name">Box 8</div>
+            <div class="fibre-tag">Notre best-seller</div>
+          </div>
+          <div class="fibre-price">
+            <span>€</span><strong>39</strong><span>,99/mois</span>
+          </div>
+        </div>
+        <div class="fibre-stats">
+          <div class="stat">
+            <div class="stat-num">8 <small>Gb/s</small></div>
+            <div class="stat-label">Débit descendant</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">1 <small>Gb/s</small></div>
+            <div class="stat-label">Débit montant</div>
+          </div>
+          <div class="stat">
+            <div class="stat-num">Wi-Fi <small>7</small></div>
+            <div class="stat-label">Dernière génération</div>
+          </div>
+        </div>
+        <ul class="fibre-features">
+          <li>✓ Appels illimités vers fixes & mobiles France</li>
+          <li>✓ Décodeur 4K HDR inclus</li>
+          <li>✓ 200+ chaînes TV</li>
+          <li>✓ Installation offerte</li>
+        </ul>
+        <a href="#" class="btn-primary lg">Tester mon éligibilité</a>
+      </div>
+
+      <div class="fibre-side">
+        <div class="mini-card">
+          <h4>Box Starter</h4>
+          <div class="mini-price">22,99 €/mois</div>
+          <p>Fibre 500 Mb/s + TV essentielle. Idéal petits foyers.</p>
+        </div>
+        <div class="mini-card">
+          <h4>Box Power Gamer</h4>
+          <div class="mini-price">54,99 €/mois</div>
+          <p>2 Gb/s symétrique + latence optimisée gaming.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Section TV -->
+<section id="tv" class="section">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">SFR TV</span>
+      <h2>Tout le divertissement, sur tous vos écrans</h2>
+      <p>200+ chaînes, replay, services SVoD, films & séries à la demande.</p>
+    </div>
+
+    <div class="tv-grid">
+      <div class="tv-tile big">
+        <div class="tv-icon">🎬</div>
+        <h3>200+ chaînes</h3>
+        <p>Sport, cinéma, info, jeunesse, découverte. Tout au même endroit, en HD et 4K.</p>
+      </div>
+      <div class="tv-tile">
+        <div class="tv-icon">📺</div>
+        <h3>Multi-écrans</h3>
+        <p>Regardez sur 4 écrans simultanément à la maison.</p>
+      </div>
+      <div class="tv-tile">
+        <div class="tv-icon">⏪</div>
+        <h3>7 jours de replay</h3>
+        <p>Ne ratez aucune émission, où que vous soyez.</p>
+      </div>
+      <div class="tv-tile">
+        <div class="tv-icon">🎮</div>
+        <h3>Cloud Gaming</h3>
+        <p>Jouez aux derniers jeux AAA, sans console.</p>
+      </div>
+      <div class="tv-tile">
+        <div class="tv-icon">🎵</div>
+        <h3>SFR Musique</h3>
+        <p>40 millions de titres, en illimité.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Avantages -->
+<section class="section soft">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Pourquoi SFR ?</span>
+      <h2>Une expérience premium, sans compromis</h2>
+    </div>
+    <div class="adv-grid">
+      <div class="adv">
+        <div class="adv-num">01</div>
+        <h4>Réseau n°1</h4>
+        <p>Couverture 5G la plus étendue de France métropolitaine.</p>
+      </div>
+      <div class="adv">
+        <div class="adv-num">02</div>
+        <h4>Sans engagement</h4>
+        <p>Changez d'avis quand vous voulez, sans frais cachés.</p>
+      </div>
+      <div class="adv">
+        <div class="adv-num">03</div>
+        <h4>Conseiller dédié</h4>
+        <p>7j/7 par chat, téléphone ou en boutique.</p>
+      </div>
+      <div class="adv">
+        <div class="adv-num">04</div>
+        <h4>Pack famille</h4>
+        <p>-50% sur la 2ème ligne mobile. -100% sur la 3ème.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA finale -->
+<section class="cta-final">
+  <div class="container">
+    <h2>Prêt à passer à SFR ?</h2>
+    <p>Activation en 2 minutes. Conservation de votre numéro garantie.</p>
+    <div class="hero-ctas center">
+      <a href="#mobile" class="btn-light lg">Voir tous les forfaits</a>
+      <a href="#" class="btn-outline-light lg">Être rappelé</a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="logo-square big">SFR</div>
+      <p class="footer-tag">Le plus grand réseau de France.</p>
+    </div>
+    <div>
+      <h5>Offres</h5>
+      <a href="#mobile">Forfaits mobile</a>
+      <a href="#fibre">Box & Fibre</a>
+      <a href="#tv">SFR TV</a>
+      <a href="#pro">SFR Pro</a>
+    </div>
+    <div>
+      <h5>Aide</h5>
+      <a href="#">Assistance</a>
+      <a href="#">Trouver une boutique</a>
+      <a href="#">Suivi de commande</a>
+      <a href="#">Espace client</a>
+    </div>
+    <div>
+      <h5>À propos</h5>
+      <a href="#">Le groupe SFR</a>
+      <a href="#">Carrières</a>
+      <a href="#">Presse</a>
+      <a href="#">Engagements RSE</a>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© 2026 SFR — Tous droits réservés. <em>Site de démonstration sans affiliation officielle.</em></span>
+    <div class="footer-links">
+      <a href="#">Mentions légales</a>
+      <a href="#">Cookies</a>
+      <a href="#">CGV</a>
+    </div>
+  </div>
+</footer>
+
+<!-- Encart StudWeb -->
+<section id="contact-studweb" class="studweb-cta">
+  <div class="container">
+    <div class="studweb-box">
+      <div>
+        <span class="studweb-label">✨ Démonstration</span>
+        <h3>Ce site a été créé par StudWeb</h3>
+        <p>Des sites professionnels comme celui-ci, livrés en 48h, à partir de <strong>89 €</strong>. Sans abonnement.</p>
+      </div>
+      <a href="mailto:contact@studweb.fr" class="btn-studweb">Commander mon site →</a>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
